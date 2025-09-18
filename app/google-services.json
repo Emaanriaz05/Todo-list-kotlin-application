@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "770368135938",
+    "project_id": "todo-list-kotlin-application",
+    "storage_bucket": "todo-list-kotlin-application.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:770368135938:android:3d1e2986b72924c5f5981b",
+        "android_client_info": {
+          "package_name": "com.example.todolistkotlinapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATgtX8l-lQ9jaU5Ys5CPzU4hXhdXNGt78"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
